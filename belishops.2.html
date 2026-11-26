@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural Comunitario - Chimaltitán, Jalisco</title>
+    <style>
+        :root {
+            --primario: #d9381e;      /* Rojo vibrante / festivo */
+            --secundario: #f4a261;    /* Naranja cálido / mango */
+            --acento: #2a9d8f;        /* Verde sandía / naturaleza */
+            --oscuro: #264653;        /* Azul profundo */
+            --fondo: #fdfaf6;         /* Crema suave */
+            --texto: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--fondo);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        /* Encabezado Principal */
+        header {
+            background: linear-gradient(135deg, var(--oscuro), var(--acento));
+            color: white;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            border-bottom: 6px solid var(--secundario);
+        }
+
+        header h1 {
+            font-size: 2.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 1rem auto;
+            opacity: 0.95;
+        }
+
+        .frase-destacada {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 0.6rem 1.4rem;
+            border-radius: 30px;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 1.15rem;
+            margin-top: 0.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        /* Contenedor General */
+        main {
+            max-width: 1050px;
+            margin: 2rem auto;
+            padding: 0 1.2rem;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            color: var(--oscuro);
+            border-left: 5px solid var(--primario);
+            padding-left: 0.8rem;
+            margin-bottom: 1.2rem;
+            font-size: 1.5rem;
+        }
+
+        /* Cuadrícula de Información */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .card {
+            background-color: var(--fondo);
+            padding: 1.2rem;
+            border-radius: 10px;
+            border-top: 4px solid var(--acento);
+        }
+
+        .card h3 {
+            color: var(--primario);
+            margin-bottom: 0.6rem;
+            font-size: 1.15rem;
+        }
+
+        .card ul {
+            padding-left: 1.2rem;
+        }
+
+        .card li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* Pasos y Materiales */
+        .dos-columnas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        ol.lista-pasos {
+            padding-left: 1.4rem;
+        }
+
+        ol.lista-pasos li {
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+        }
+
+        ul.lista-simple {
+            list-style: none;
+        }
+
+        ul.lista-simple li {
+            padding: 0.35rem 0;
+            border-bottom: 1px dashed #e0e0e0;
+        }
+
+        /* Galería de Fotografías */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .foto-item {
+            background: var(--fondo);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: transform 0.25s ease;
+        }
+
+        .foto-item:hover {
+            transform: translateY(-4px);
+        }
+
+        .foto-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .foto-caption {
+            padding: 0.8rem 1rem;
+            font-size: 0.92rem;
+            color: var(--oscuro);
+            font-weight: 600;
+            text-align: center;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: var(--oscuro);
+            color: white;
+            text-align: center;
+            padding: 1.8rem 1rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin-bottom: 0.4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mural Comunitario — Chimaltitán, Jalisco 🎨</h1>
+        <p>Recuperando una pared deteriorada cerca de la Unidad Deportiva para transformarla en un espacio lleno de cultura, valores y orgullo local.</p>
+        <div class="frase-destacada">
+            "Chimaltitán: Un pequeño rincón con una gran historia"
+        </div>
+    </header>
+
+    <main>
+        <!-- Objetivo y Ubicación -->
+        <section>
+            <h2>🎯 El Proyecto y el Espacio</h2>
+            <p style="margin-bottom: 1rem;">
+                El objetivo es recuperar una pared sin uso, deteriorada y sucia cerca de la <strong>Unidad Deportiva de Chimaltitán, Jalisco</strong>, convirtiéndola en un mural que refleje nuestra identidad: nuestras fiestas, nuestra fe, nuestras frutas y nuestros valores.
+            </p>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>📍 Lugar Intervenido</h3>
+                    <p>Pared exterior junto a la Unidad Deportiva, Chimaltitán, Jalisco.</p>
+                </div>
+                <div class="card">
+                    <h3>👥 Participantes</h3>
+                    <p>Estudiantes, vecinos de Chimaltitán, maestros y autoridades del municipio.</p>
+                </div>
+                <div class="card">
+                    <h3>✨ Impacto Esperado</h3>
+                    <p>Un espacio digno, visitado y cuidado por los jóvenes y familias para tomarse fotos con orgullo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elementos del Diseño -->
+        <section>
+            <h2>🎨 ¿Qué representa el mural?</h2>
+            <div class="grid-3">
+                <div class="card" style="border-top-color: var(--primario);">
+                    <h3>1. Nuestras Festividades</h3>
+                    <ul>
+                        <li>Fiesta patronal de Chimaltitán</li>
+                        <li>Danzas tradicionales, música y banda</li>
+                        <li>Fuegos artificiales y convivencia del pueblo</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-top-color: var(--secundario);">
+                    <h3>2. Fe y Tradición</h3>
+                    <ul>
+                        <li><strong>San Pascual Bailón</strong>, patrono muy querido</li>
+                        <li>La iglesia del municipio</li>
+                        <li>El deporte y nuestra identidad comunitaria</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-top-color: var(--acento);">
+                    <h3>3. Las Frutas de Aquí</h3>
+                    <ul>
+                        <li>Mango, guamúchil y guayaba</li>
+                        <li>Sandía, tamarindo y pitaya</li>
+                        <li>Homenaje al trabajo de nuestra gente</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proceso y Materiales -->
+        <section>
+            <h2>📋 Proceso de Realización y Materiales</h2>
+            <div class="dos-columnas">
+                <div>
+                    <h3 style="color: var(--oscuro); margin-bottom: 0.8rem;">Pasos del Proyecto</h3>
+                    <ol class="lista-pasos">
+                        <li>Pedir permiso para pintar la pared de la Unidad.</li>
+                        <li>Limpiar y resanar la superficie.</li>
+                        <li>Presentar y proyectar el boceto.</li>
+                        <li>Trazar el dibujo: fiestas, San Pascual Bailón y frutas.</li>
+                        <li>Pintar en equipo.</li>
+                        <li>Inauguración con foto del antes y después.</li>
+                    </ol>
+                </div>
+                <div>
+                    <h3 style="color: var(--oscuro); margin-bottom: 0.8rem;">🛠️ Materiales Utilizados</h3>
+                    <ul class="lista-simple">
+                        <li>🎨 Pinturas de colores vibrantes y tinta negra</li>
+                        <li>🖌️ Brochas y pinceles de distintos grosores</li>
+                        <li>🧹 Cubetas y escobas para limpieza previa</li>
+                        <li>🪜 Escaleras y soportes para zonas altas</li>
+                        <li>✏️ Proyector, lápices y marcadores para el trazo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería Fotográfica -->
+        <section>
+            <h2>📸 Galería del Proceso</h2>
+            <p style="margin-bottom: 1.2rem;">Evidencia fotográfica del trabajo en equipo durante el trazo nocturno, delineado y pintado del mural:</p>
+            <div class="galeria">
+                <div class="foto-item">
+                    <img src="1000044996.jpg" alt="Proyección del boceto en la pared de noche">
+                    <div class="foto-caption">1. Proyección nocturna del boceto sobre el muro</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000044992.jpg" alt="Estudiantes trazando el dibujo proyectado">
+                    <div class="foto-caption">2. Trazando las líneas guía en equipo</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000044991.jpg" alt="Vista amplia del trazo nocturno">
+                    <div class="foto-caption">3. Avance del trazo de la frase y figuras principales</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000045179.jpg" alt="Delineado en negro durante el día">
+                    <div class="foto-caption">4. Delineado en negro de las festividades y frutas</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000045182.jpg" alt="Avance del delineado del mural">
+                    <div class="foto-caption">5. Detallando los contornos de las letras y danzantes</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000045183.jpg" alt="Estudiantes trabajando en escalera en el delineado">
+                    <div class="foto-caption">6. Trabajo colaborativo en las partes altas</div>
+                </div>
+                <div class="foto-item">
+                    <img src="1000045275.jpg" alt="Aplicando color a San Pascual Bailón y las frutas">
+                    <div class="foto-caption">7. Aplicando color a San Pascual Bailón y los detalles</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Mural Comunitario — Chimaltitán, Jalisco</strong></p>
+        <p>Hecho con 💖 por los estudiantes de Chimaltitán, Jalisco</p>
+    </footer>
+
+</body>
+</html>
